@@ -2,6 +2,10 @@
 
 `attoparsec-framer` uses [PVP Versioning][1].
 
+## 0.1.0.13 -- 2026-09-29
+
+* Dedup upper bounds on QuickCheck
+
 ## 0.1.0.12 -- 2026-09-29
 
 * Relax upper bounds on network-run
